@@ -17,7 +17,7 @@
 
 - 🎓 Engineering cycle in **Data Science** at **CY Tech** (France), after preparatory classes in Morocco
 - 📦 Work-study at **DHL**, where I build forecasting systems that run in production
-- 🔬 Currently implementing **N-BEATS from scratch** in PyTorch and going deeper into time-series research
+- 🔬 Researching **time series foundation models** and forecast reconciliation, and implementing **N-BEATS from scratch** in PyTorch
 - 🎯 Looking for a **full-time role or an industrial PhD (CIFRE)** in Machine Learning, Forecasting or MLOps from **September 2027**
 - 🌍 From Togo 🇹🇬, based in France 🇫🇷 · French / English
 
@@ -31,6 +31,14 @@
 | **Forecast Europe** | Hierarchical time-series forecasting across ~40 countries and ~800 agencies. DeepAR / Chronos-T5 stacked with gradient boosting | **WAPE 0.072** |
 
 <sub>Built with Python, Dataiku, Snowflake and Power BI. Code is proprietary.</sub>
+
+---
+
+### 📄 Research
+
+**Do Time Series Foundation Models Still Need Forecast Reconciliation?**<br>
+A zero-shot evaluation on two hierarchies (Tourism and an M5 subsample). Two takeaways: using the median as a point forecast can badly bias aggregated totals, and once that bias is removed, post-hoc reconciliation shows no statistically established accuracy gain for the foundation models tested. It remains a cheap way to enforce coherence.<br>
+[📑 Full study (PDF)](https://github.com/davekg8/tsfm-hierarchical-reconciliation/blob/main/paper/main.pdf) · [💻 Code](https://github.com/davekg8/tsfm-hierarchical-reconciliation)
 
 ---
 
